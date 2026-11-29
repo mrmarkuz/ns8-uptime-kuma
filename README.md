@@ -3,7 +3,7 @@
 [Uptime Kuma](https://github.com/louislam/uptime-kuma) for NethServer 8: a self-hosted monitoring tool
 for websites, ports, mail servers and certificates.
 
-There's a fork this repo, [stephdl/ns8-kuma](https://github.com/mrmarkuz/ns8-uptime-kuma), see [NS8 App Index](https://nethserver.github.io/ns8-apps/).
+There's a fork of this repo: [stephdl/ns8-kuma](https://github.com/stephdl/ns8-kuma), see also [NS8 App Index](https://nethserver.github.io/ns8-apps/).
 It has its own name, `kuma`, so both modules can be installed on the same cluster.
 
 ## Install
