@@ -20,8 +20,8 @@ corepack_version=0.36.0
 # Create a new empty container image
 container=$(buildah from scratch)
 
-# Reuse existing nodebuilder-kuma container, to speed up builds
-if ! buildah containers --format "{{.ContainerName}}" | grep -q nodebuilder-kuma; then
+# Reuse existing nodebuilder-uptime-kuma container, to speed up builds
+if ! buildah containers --format "{{.ContainerName}}" | grep -q nodebuilder-uptime-kuma; then
     echo "Pulling NodeJS runtime..."
     buildah from --name nodebuilder-uptime-kuma -v "${PWD}:/usr/src:Z" docker.io/library/node:26.13.1-slim
     buildah run nodebuilder-uptime-kuma sh -c "npm install -g corepack@${corepack_version} && corepack enable"
